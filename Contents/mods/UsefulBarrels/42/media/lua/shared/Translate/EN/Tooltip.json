@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "%1 is required. <LINE> Keep it in your inventory or place it nearby.",
+    "Tooltip_UB_FunnelMissing": "%1 is required. <LINE> Keep it in your inventory or place it nearby.",
+    "Tooltip_UB_CantAddFluid": "Can't add this fluid",
+    "Tooltip_UB_BarrelEmpty": "Barrel is empty",
+    "Tooltip_UB_BarrelFull": "Barrel is full",
+    "Tooltip_UB_DropHeavyItem": "Drop the heavy item first.",
+    "Tooltip_UB_InVehicle": "Can't do this inside a vehicle.",
+    "Tooltip_UB_ObjectUnreachable": "Object is unreachable.",
+    "Tooltip_UB_ObjectTooFar": "Object is too far away.",
+    "Tooltip_UB_TakeRequiresHose": "Rubber Hose required",
+    "Tooltip_UB_FillRequiresFunnel": "Funnel required",
+    "Tooltip_UB_PlumbingSealed": "The barrel feeding this plumbing is sealed. <LINE> Unscrew its plug or cut its lid first.",
+    "Tooltip_UB_PlumbingNotWater": "The barrel feeding this plumbing holds something other than water."
+}

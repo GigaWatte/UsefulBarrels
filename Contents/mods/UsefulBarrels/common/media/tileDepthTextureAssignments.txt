@@ -1,0 +1,10 @@
+tileDepthTextureAssignments
+{
+    VERSION = 1,
+    useful_barrels_1_0 = crafted_01_24,
+    useful_barrels_1_1 = crafted_01_24,
+    useful_barrels_1_2 = crafted_01_24,
+    useful_barrels_1_3 = crafted_01_24,
+    useful_barrels_1_4 = crafted_01_24,
+    useful_barrels_1_17 = crafted_01_24,
+}

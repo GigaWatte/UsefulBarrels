@@ -1,0 +1,5 @@
+{
+    "IGUI_UB_RequiresHose": "Requires a Rubber Hose",
+    "IGUI_UB_RequiresFunnel": "Requires a Funnel",
+    "IGUI_UB_PlumbingBlocked": "The barrel feeding this plumbing can't be used"
+}

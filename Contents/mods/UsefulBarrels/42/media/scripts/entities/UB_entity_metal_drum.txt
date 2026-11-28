@@ -1,0 +1,225 @@
+module Base
+{
+    entity UB_MetalDrum
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_UB_MetalDrum,
+            uiEnabled = false,
+        }
+        component SpriteConfig
+        {
+            health = 300,
+            isThumpable = true,
+            face N
+            {
+                layer { row = crafted_01_32, }
+            }
+        }
+        component ContextMenuConfig
+        {
+            contextEntry
+            {
+                menu = UB_RefuelFromVehicle,
+                customSubmenu = UB_VehicleMenuCode.AddSiphonFromVehicleMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PumpFuel,
+                customSubmenu = UB_GasPumpContextMenu.AddGasPumpMenu,
+            }
+            contextEntry
+            {
+                menu = UB_AddFromFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddFillFromMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PourIntoFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddPourIntoMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_UnscrewPlug,
+                customSubmenu = UB_ContextMenuCode.ProcessBarrelAction,
+                extraParam = MetalDrum_UnscrewLid,
+            }
+            contextEntry
+            {
+                menu = UB_UncutLid,
+                customSubmenu = UB_ContextMenuCode.ProcessBarrelAction,
+                extraParam = MetalDrum_UncutLid,
+            }
+            contextEntry
+            {
+                menu = UB_Handler,
+                customSubmenu = UB_ContextMenuCode.MenuHandler,
+            }
+        }
+        component FluidContainer
+        {
+            ContainerName = MetalDrum,
+            Capacity = 200.0,
+            InputLocked = true,
+            Opened = false,
+            HiddenAmount = true,
+        }
+    }
+    entity UB_Uncutted_MetalDrum
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_UB_MetalDrum,
+            uiEnabled = false,
+        }
+        component SpriteConfig
+        {
+            face N
+            {
+                layer { row = crafted_01_24, }
+            }
+        }
+        component ContextMenuConfig
+        {
+            contextEntry
+            {
+                menu = UB_RefuelFromVehicle,
+                customSubmenu = UB_VehicleMenuCode.AddSiphonFromVehicleMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PumpFuel,
+                customSubmenu = UB_GasPumpContextMenu.AddGasPumpMenu,
+            }
+            contextEntry
+            {
+                menu = UB_AddFromFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddFillFromMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PourIntoFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddPourIntoMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_CloseLid,
+                customSubmenu = UB_ContextMenuCode.ProcessBarrelAction,
+                extraParam = MetalDrum_CloseLid,
+            }
+            contextEntry
+            {
+                menu = UB_Handler,
+                customSubmenu = UB_ContextMenuCode.MenuHandler,
+            }
+        }
+        component FluidContainer
+        {
+            ContainerName = MetalDrum,
+            Capacity = 200.0,
+            RainFactor = 0.4,
+        }
+    }
+    entity UB_Unscrewed_MetalDrum
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_UB_MetalDrum,
+            uiEnabled = false,
+        }
+        component ContextMenuConfig
+        {
+            contextEntry
+            {
+                menu = UB_RefuelFromVehicle,
+                customSubmenu = UB_VehicleMenuCode.AddSiphonFromVehicleMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PumpFuel,
+                customSubmenu = UB_GasPumpContextMenu.AddGasPumpMenu,
+            }
+            contextEntry
+            {
+                menu = UB_AddFromFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddFillFromMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PourIntoFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddPourIntoMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_UncutLid,
+                customSubmenu = UB_ContextMenuCode.ProcessBarrelAction,
+                extraParam = MetalDrum_UncutLid,
+            }
+            contextEntry
+            {
+                menu = UB_Handler,
+                customSubmenu = UB_ContextMenuCode.MenuHandler,
+            }
+        }
+        component FluidContainer
+        {
+            ContainerName = MetalDrum,
+            Capacity = 200.0,
+            InputLocked = false,
+            Opened = true,
+        }
+    }
+    entity UB_Covered_MetalDrum
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_UB_MetalDrum,
+            uiEnabled = false,
+        }
+        component ContextMenuConfig
+        {
+            contextEntry
+            {
+                menu = UB_RefuelFromVehicle,
+                customSubmenu = UB_VehicleMenuCode.AddSiphonFromVehicleMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PumpFuel,
+                customSubmenu = UB_GasPumpContextMenu.AddGasPumpMenu,
+            }
+            contextEntry
+            {
+                menu = UB_AddFromFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddFillFromMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_PourIntoFixture,
+                customSubmenu = UB_MapObjectContextMenu.AddPourIntoMapObjectsMenu,
+            }
+            contextEntry
+            {
+                menu = UB_OpenLid,
+                customSubmenu = UB_ContextMenuCode.ProcessBarrelAction,
+                extraParam = MetalDrum_OpenLid,
+            }
+            contextEntry
+            {
+                menu = UB_Handler,
+                customSubmenu = UB_ContextMenuCode.MenuHandler,
+            }
+        }
+        component FluidContainer
+        {
+            ContainerName = MetalDrum,
+            Capacity = 200.0,
+            InputLocked = false,
+            Opened = true,
+        }
+    }
+}

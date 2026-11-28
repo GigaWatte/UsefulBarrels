@@ -1,0 +1,91 @@
+VERSION = 1,
+
+option UsefulBarrels.RequirePipeWrench
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsRequirePipeWrench,}
+
+option UsefulBarrels.RequireWeldingTorch
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsRequireWeldingTorch,}
+
+option UsefulBarrels.ForceEquipTools
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsForceEquipTools,}
+
+option UsefulBarrels.RequireHoseForTake
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsRequireHose,}
+
+option UsefulBarrels.RequireFunnelForFill
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsRequireFunnelForFill,}
+
+option UsefulBarrels.FunnelSpeedUpFillModifier
+{type = double, min = 1, max = 2, default = 1.25, page = UsefulBarrels, translation = UsefulBarrelsFunnelSpeedUpFillModifier,}
+
+option UsefulBarrels.TransferTimePerLitre
+{type = integer, min = 5, max = 200, default = 40, page = UsefulBarrels, translation = UsefulBarrelsTransferTimePerLitre,}
+
+option UsefulBarrels.FunnelIsGlobal
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsFunnelIsGlobal,}
+
+option UsefulBarrels.EnableGeneratorRefuel
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsEnableGeneratorRefuel,}
+
+option UsefulBarrels.GeneratorRefuelRequiresHose
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsGeneratorRefuelRequiresHose,}
+
+option UsefulBarrels.EnableCarRefuel
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsEnableVehicleRefuel,}
+
+option UsefulBarrels.CarRefuelRequiresHose
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsVehicleRefuelRequiresHose,}
+
+option UsefulBarrels.EnableFillBarrelFromVehicles
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsEnableFillBarrelFromVehicles,}
+
+option UsefulBarrels.FillBarrelFromVehiclesRequiresHose
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsFillBarrelFromVehiclesRequiresHose,}
+
+option UsefulBarrels.EnableFillFromGasPump
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsEnableFillFromGasPump,}
+
+option UsefulBarrels.FillBarrelFromGasPumpRequiresHose
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsFillBarrelFromGasPumpRequiresHose,}
+
+option UsefulBarrels.EnableInteractWithMapObjects
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsEnableInteractWithMapObjects,}
+
+option UsefulBarrels.InteractBarrelWithMapObjectsRequiresHose
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsInteractBarrelWithMapObjectsRequiresHose,}
+
+option UsefulBarrels.PlumbingAllowNonWater
+{type = boolean, default = true, page = UsefulBarrels, translation = UsefulBarrelsPlumbingAllowNonWater,}
+
+option UsefulBarrels.HideUnavailableOptions
+{type = boolean, default = false, page = UsefulBarrels, translation = UsefulBarrelsHideUnavailableOptions,}
+
+option UsefulBarrels.HoseLength
+{type = integer, min = 2, max = 10, default = 3, page = UsefulBarrels, translation = UsefulBarrelsHoseLength,}
+
+option UsefulBarrels.ToolSearchDistance
+{type = integer, min = 0, max = 5, default = 2, page = UsefulBarrels, translation = UsefulBarrelsToolSearchDistance,}
+
+option UsefulBarrels.BlowTorchUsesPerCut
+{type = integer, min = 0, max = 20, default = 2, page = UsefulBarrels, translation = UsefulBarrelsBlowTorchUsesPerCut,}
+
+option UsefulBarrels.BarrelCapacity
+{type = integer, min = 0, max = 500, default = 0, page = UsefulBarrels, translation = UsefulBarrelsBarrelCapacity,}
+
+option UsefulBarrels.BarrelHealth
+{type = integer, min = 0, max = 500, default = 0, page = UsefulBarrels, translation = UsefulBarrelsBarrelHealth,}
+
+option UsefulBarrels.OpenBarrelRainFactor
+{type = double, min = 0, max = 2, default = 0, page = UsefulBarrels, translation = UsefulBarrelsOpenBarrelRainFactor,}
+
+option UsefulBarrels.InitialFluidSpawnChance
+{type = integer, min = 0, max = 100, default = 10, page = UsefulBarrels, translation = UsefulBarrelsInitialFluidSpawnChance,}
+
+option UsefulBarrels.InitialFluidMinPercent
+{type = integer, min = 0, max = 100, default = 10, page = UsefulBarrels, translation = UsefulBarrelsInitialFluidMinPercent,}
+
+option UsefulBarrels.InitialFluidMaxPercent
+{type = integer, min = 0, max = 100, default = 40, page = UsefulBarrels, translation = UsefulBarrelsInitialFluidMaxPercent,}
+
+option UsefulBarrels.InitialFluidPool
+{type = string, default = Petrol Petrol TaintedWater Bleach Acid CleaningLiquid PoisonPotent Dye, page = UsefulBarrels, translation = UsefulBarrelsInitialFluidPool,}

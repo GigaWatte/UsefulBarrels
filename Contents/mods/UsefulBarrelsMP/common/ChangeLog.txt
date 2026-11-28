@@ -1,0 +1,39 @@
+[ 31/08/2026 ]
+4.0.10:
+- Fix a possible runtime error caused by the map object name variable being null
+[ 16/08/2026 ]
+4.0.9:
+- Fix possible runtime error in isPuddleOrRiver function
+[ 16/08/2026 ]
+4.0.8:
+- Re-enable lid cutting feature
+[ 01/08/2026 ]
+4.0.7.1:
+- Temporarily disabled lid cutting feature
+[ 30/07/2026 ]
+4.0.7:
+- Fixed tiledef issues causing the mod to not appear in mod list
+- Removed old version for 42.12
+[ 17/04/2026 ]
+4.0.6:
+- patched container info panel not working with the barrels (Thanks to SP4RTAN for the patch)
+[ 05/03/2026 ]
+4.0.5:
+- updated translations due to 42.15 update
+[ 05/03/2026 ]
+4.0.3:
+- Add lid cut features
+[ 20/02/2026 ]
+4.0.3:
+- Transfer fluid from map objects reintroduced
+[ 13/02/2026 ]
+4.0.2:
+- Fixed generator refuel time
+[ 01/01/2026 ]
+4.0.1:
+- Add generator refuel for MP
+- BASE_FUEL_TRANSFER_RATE restore to 50
+[ 01/01/2026 ]
+4.0.0:
+- Updated game version 42.13.1
+- Add MP support for basic features

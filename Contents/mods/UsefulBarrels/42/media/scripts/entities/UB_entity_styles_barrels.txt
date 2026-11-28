@@ -1,0 +1,30 @@
+module Base
+{
+    xuiSkin default
+    {
+        entity ES_UB_OrangeBarrel
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = EC_UB_OrangeBarrel,
+            Icon = Item_Drum_Orange,
+        }
+        entity ES_UB_MetalDrum
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = EC_UB_MetalDrum,
+            Icon = Item_Drum_Grey,
+        }
+        entity ES_UB_DarkGreenBarrel
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = EC_UB_DarkGreenBarrel,
+            Icon = Item_Drum_Green,
+        }
+        entity ES_UB_LightGreenBarrel
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = EC_UB_LightGreenBarrel,
+            Icon = Item_Drum_Olive,
+        }
+    }
+}

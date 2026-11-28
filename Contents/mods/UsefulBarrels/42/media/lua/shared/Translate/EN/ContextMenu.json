@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "Unscrew Plug",
+    "ContextMenu_UB_UncutLid": "Cut Lid",
+    "ContextMenu_UB_CloseLid": "Close Lid",
+    "ContextMenu_UB_OpenLid": "Open Lid",
+    "ContextMenu_UB_RefuelFromVehicle": "Add from Gas Tank",
+    "ContextMenu_UB_PumpFuel": "Add from Fuel Pump",
+    "ContextMenu_UB_AddFromFixture": "Add from Object",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "Refuel from Barrel",
+    "ContextMenu_UB_BarrelUncutAction": "Cutting Barrel Lid",
+    "ContextMenu_UB_UnscrewAction": "Unscrewing Barrel Plug",
+    "ContextMenu_UB_PourIntoFixture": "Pour into Object",
+    "ContextMenu_UB_NoFixturesAvailable": "No objects to add from",
+    "ContextMenu_UB_UsefulBarrel": "Barrel"
+}

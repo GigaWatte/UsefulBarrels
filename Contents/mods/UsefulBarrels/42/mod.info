@@ -1,0 +1,12 @@
+name=Useful Barrels
+modversion=5.0.0
+id=UsefulBarrels
+description=Barrels can actually be more than just a sprite!
+poster=poster.png
+pack=UB_Tiles
+tiledef=UB_tiledefinitions 5281
+tiledef=UB_tiledefinitions.patch 5282
+incompatible=UsefulBarrelsMP
+icon=icon.png
+author=GigaWatte
+versionMin=42.22.2

@@ -1,0 +1,155 @@
+module Base
+{
+    entity Charcoal_Burner_MetalDrum
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_Charcoal_Burner,
+            uiEnabled = true,
+        }
+        component CraftBench
+        {
+            Recipes = WoodCharcoal,
+        }
+        component SpriteConfig
+        {
+            health = 100,
+            skillBaseHealth = 20,
+            face SINGLE
+            {
+                layer
+                {
+                    row = crafted_02_51,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildLowNoTool,
+            time = 50,
+            category = Blacksmithing,
+            Tooltip = Tooltip_craft_charcoalBurnerDesc,
+            OnCreate = UB_RecipeCode.ConsumeFluidContainerInputs,
+            inputs
+            {
+                item 1 [Base.MetalDrum] flags[IsEmpty],
+                item 4 [Base.Stone2],
+            }
+        }
+    }
+    entity Charcoal_Burner_OrangeBarrel
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_Charcoal_Burner,
+            uiEnabled = true,
+        }
+        component CraftBench
+        {
+            Recipes = WoodCharcoal,
+        }
+        component SpriteConfig
+        {
+            health = 100,
+            skillBaseHealth = 20,
+            face SINGLE
+            {
+                layer
+                {
+                    row = crafted_02_49,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildLowNoTool,
+            time = 50,
+            category = Blacksmithing,
+            Tooltip = Tooltip_craft_charcoalBurnerDesc,
+            OnCreate = UB_RecipeCode.ConsumeFluidContainerInputs,
+            inputs
+            {
+                item 1 [Base.Mov_OrangeBarrel] flags[IsEmpty],
+                item 4 [Base.Stone2],
+            }
+        }
+    }
+    entity Charcoal_Burner_DarkGreenBarrel
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_Charcoal_Burner,
+            uiEnabled = true,
+        }
+        component CraftBench
+        {
+            Recipes = WoodCharcoal,
+        }
+        component SpriteConfig
+        {
+            health = 100,
+            skillBaseHealth = 20,
+            face SINGLE
+            {
+                layer
+                {
+                    row = crafted_02_50,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildLowNoTool,
+            time = 50,
+            category = Blacksmithing,
+            Tooltip = Tooltip_craft_charcoalBurnerDesc,
+            OnCreate = UB_RecipeCode.ConsumeFluidContainerInputs,
+            inputs
+            {
+                item 1 [Base.Mov_DarkGreenBarrel] flags[IsEmpty],
+                item 4 [Base.Stone2],
+            }
+        }
+    }
+    entity Charcoal_Burner_LightGreenBarrel
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_Charcoal_Burner,
+            uiEnabled = true,
+        }
+        component CraftBench
+        {
+            Recipes = WoodCharcoal,
+        }
+        component SpriteConfig
+        {
+            health = 100,
+            skillBaseHealth = 20,
+            face SINGLE
+            {
+                layer
+                {
+                    row = false crafted_02_48,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildLowNoTool,
+            time = 50,
+            category = Blacksmithing,
+            Tooltip = Tooltip_craft_charcoalBurnerDesc,
+            OnCreate = UB_RecipeCode.ConsumeFluidContainerInputs,
+            inputs
+            {
+                item 1 [Base.Mov_LightGreenBarrel] flags[IsEmpty],
+                item 4 [Base.Stone2],
+            }
+        }
+    }
+}
