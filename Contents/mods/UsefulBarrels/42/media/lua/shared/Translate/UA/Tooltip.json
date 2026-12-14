@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "Потрібно: %1. <LINE> Тримайте предмет в інвентарі або покладіть поруч.",
+    "Tooltip_UB_FunnelMissing": "Потрібно: %1. <LINE> Тримайте предмет в інвентарі або покладіть поруч.",
+    "Tooltip_UB_CantAddFluid": "Неможливо додати цю рідину",
+    "Tooltip_UB_BarrelEmpty": "Бочка порожня",
+    "Tooltip_UB_BarrelFull": "Бочка повна",
+    "Tooltip_UB_DropHeavyItem": "Спочатку покладіть важкий предмет.",
+    "Tooltip_UB_InVehicle": "Неможливо зробити це в транспорті.",
+    "Tooltip_UB_ObjectUnreachable": "Об'єкт недосяжний.",
+    "Tooltip_UB_ObjectTooFar": "Об'єкт надто далеко.",
+    "Tooltip_UB_TakeRequiresHose": "Потрібен гумовий шланг",
+    "Tooltip_UB_FillRequiresFunnel": "Потрібна лійка",
+    "Tooltip_UB_PlumbingSealed": "Бочка, що живить цей водопровід, запечатана. <LINE> Спочатку відкрутіть її пробку або виріжте кришку.",
+    "Tooltip_UB_PlumbingNotWater": "У бочці, що живить цей водопровід, не лише вода."
+}

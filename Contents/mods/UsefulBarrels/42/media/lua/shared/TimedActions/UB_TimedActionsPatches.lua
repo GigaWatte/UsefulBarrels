@@ -14,7 +14,6 @@ require "Vehicles/TimedActions/ISAddGasolineToVehicle"
 require "TimedActions/ISAddFuel"
 require "TimedActions/ISWashYourself"
 require "TimedActions/ISWashClothing"
-require "TimedActions/ISCleanBandage"
 local UB_Utils = require "UB_Utils"
 local UB_Sandbox = require "UB_Sandbox"
 local UB_Barrel = require "UB_Barrel"
@@ -172,7 +171,6 @@ local function guardPlumbing(class, field)
     end
 end
 guardPlumbing(ISTakeWaterAction, "waterObject")
-guardPlumbing(ISCleanBandage, "waterObject")
 guardPlumbing(ISWashYourself, "sink")
 guardPlumbing(ISWashClothing, "sink")
 local original_fluidTransfer_isValid = ISFluidTransferAction.isValid

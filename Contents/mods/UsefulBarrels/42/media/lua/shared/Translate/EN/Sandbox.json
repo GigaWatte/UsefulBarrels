@@ -7,7 +7,7 @@
     "Sandbox_UsefulBarrelsForceEquipTools": "Equip tools for actions",
     "Sandbox_UsefulBarrelsForceEquipTools_tooltip": "Tools are equipped in hand for the action and put back afterwards.\\nWhen disabled, having the tool in inventory is enough.",
     "Sandbox_UsefulBarrelsRequireHose": "Require Rubber Hose to take fluid",
-    "Sandbox_UsefulBarrelsRequireHose_tooltip": "A Rubber Hose (in inventory or nearby) is required to take fluid from a barrel into a carried item (Fill, Transfer Liquid window).\\nBarrels with an open top don't need one for water.\nTransfers with objects have their own option.",
+    "Sandbox_UsefulBarrelsRequireHose_tooltip": "A Rubber Hose (in inventory or nearby) is required to take fluid from a barrel into a carried item (Fill, Transfer Liquid window).\\nBarrels with an open top don't need one for water.\\nTransfers with objects have their own option.",
     "Sandbox_UsefulBarrelsRequireFunnelForFill": "Require Funnel to add fluid",
     "Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip": "A Funnel (in inventory or nearby) is required to pour fluid into a barrel.\\nBarrels with an open top don't need one.",
     "Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier": "Funnel speed bonus",

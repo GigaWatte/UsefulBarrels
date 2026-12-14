@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "Відкрутити пробку",
+    "ContextMenu_UB_UncutLid": "Вирізати кришку",
+    "ContextMenu_UB_CloseLid": "Закрити кришку",
+    "ContextMenu_UB_OpenLid": "Відкрити кришку",
+    "ContextMenu_UB_RefuelFromVehicle": "Набрати з паливного бака",
+    "ContextMenu_UB_PumpFuel": "Набрати з паливної колонки",
+    "ContextMenu_UB_AddFromFixture": "Набрати з об'єкта",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "Заправити з бочки",
+    "ContextMenu_UB_BarrelUncutAction": "Вирізання кришки бочки",
+    "ContextMenu_UB_UnscrewAction": "Відкручування пробки бочки",
+    "ContextMenu_UB_PourIntoFixture": "Перелити в об'єкт",
+    "ContextMenu_UB_NoFixturesAvailable": "Немає об'єктів, з яких можна набрати",
+    "ContextMenu_UB_UsefulBarrel": "Бочка"
+}

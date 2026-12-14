@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "Dévisser le bouchon",
+    "ContextMenu_UB_UncutLid": "Découper le couvercle",
+    "ContextMenu_UB_CloseLid": "Fermer le couvercle",
+    "ContextMenu_UB_OpenLid": "Ouvrir le couvercle",
+    "ContextMenu_UB_RefuelFromVehicle": "Remplir depuis le réservoir",
+    "ContextMenu_UB_PumpFuel": "Remplir depuis la pompe à essence",
+    "ContextMenu_UB_AddFromFixture": "Remplir depuis un objet",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "Faire le plein depuis le baril",
+    "ContextMenu_UB_BarrelUncutAction": "Découpe du couvercle du baril",
+    "ContextMenu_UB_UnscrewAction": "Dévissage du bouchon du baril",
+    "ContextMenu_UB_PourIntoFixture": "Verser dans un objet",
+    "ContextMenu_UB_NoFixturesAvailable": "Aucun objet depuis lequel remplir",
+    "ContextMenu_UB_UsefulBarrel": "Baril"
+}

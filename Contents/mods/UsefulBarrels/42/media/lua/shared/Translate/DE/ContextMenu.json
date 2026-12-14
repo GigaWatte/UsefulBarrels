@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "Stopfen abschrauben",
+    "ContextMenu_UB_UncutLid": "Deckel aufschneiden",
+    "ContextMenu_UB_CloseLid": "Deckel schließen",
+    "ContextMenu_UB_OpenLid": "Deckel öffnen",
+    "ContextMenu_UB_RefuelFromVehicle": "Aus dem Tank befüllen",
+    "ContextMenu_UB_PumpFuel": "An der Zapfsäule befüllen",
+    "ContextMenu_UB_AddFromFixture": "Aus Objekt befüllen",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "Aus Fass betanken",
+    "ContextMenu_UB_BarrelUncutAction": "Fassdeckel aufschneiden",
+    "ContextMenu_UB_UnscrewAction": "Fassstopfen abschrauben",
+    "ContextMenu_UB_PourIntoFixture": "In Objekt gießen",
+    "ContextMenu_UB_NoFixturesAvailable": "Keine Objekte zum Befüllen",
+    "ContextMenu_UB_UsefulBarrel": "Fass"
+}

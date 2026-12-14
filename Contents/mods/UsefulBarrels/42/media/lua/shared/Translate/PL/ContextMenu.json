@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "Odkręć korek",
+    "ContextMenu_UB_UncutLid": "Wytnij pokrywę",
+    "ContextMenu_UB_CloseLid": "Zamknij pokrywę",
+    "ContextMenu_UB_OpenLid": "Otwórz pokrywę",
+    "ContextMenu_UB_RefuelFromVehicle": "Dolej z baku",
+    "ContextMenu_UB_PumpFuel": "Dolej z dystrybutora",
+    "ContextMenu_UB_AddFromFixture": "Dolej z obiektu",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "Zatankuj z beczki",
+    "ContextMenu_UB_BarrelUncutAction": "Wycinanie pokrywy beczki",
+    "ContextMenu_UB_UnscrewAction": "Odkręcanie korka beczki",
+    "ContextMenu_UB_PourIntoFixture": "Przelej do obiektu",
+    "ContextMenu_UB_NoFixturesAvailable": "Brak obiektów, z których można dolać",
+    "ContextMenu_UB_UsefulBarrel": "Beczka"
+}

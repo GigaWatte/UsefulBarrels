@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "Wymagany przedmiot: %1. <LINE> Trzymaj go w ekwipunku lub połóż w pobliżu.",
+    "Tooltip_UB_FunnelMissing": "Wymagany przedmiot: %1. <LINE> Trzymaj go w ekwipunku lub połóż w pobliżu.",
+    "Tooltip_UB_CantAddFluid": "Nie można dolać tego płynu",
+    "Tooltip_UB_BarrelEmpty": "Beczka jest pusta",
+    "Tooltip_UB_BarrelFull": "Beczka jest pełna",
+    "Tooltip_UB_DropHeavyItem": "Najpierw odłóż ciężki przedmiot.",
+    "Tooltip_UB_InVehicle": "Nie można tego zrobić w pojeździe.",
+    "Tooltip_UB_ObjectUnreachable": "Obiekt jest poza zasięgiem.",
+    "Tooltip_UB_ObjectTooFar": "Obiekt jest za daleko.",
+    "Tooltip_UB_TakeRequiresHose": "Wymagany wąż gumowy",
+    "Tooltip_UB_FillRequiresFunnel": "Wymagany lejek",
+    "Tooltip_UB_PlumbingSealed": "Beczka zasilająca tę instalację jest zamknięta. <LINE> Najpierw odkręć jej korek lub wytnij pokrywę.",
+    "Tooltip_UB_PlumbingNotWater": "Beczka zasilająca tę instalację zawiera coś innego niż woda."
+}

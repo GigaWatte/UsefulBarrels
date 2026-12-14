@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "Deșurubează Dopul",
+    "ContextMenu_UB_UncutLid": "Taie Capacul",
+    "ContextMenu_UB_CloseLid": "Închide Capacul",
+    "ContextMenu_UB_OpenLid": "Deschide Capacul",
+    "ContextMenu_UB_RefuelFromVehicle": "Adaugă din Rezervor",
+    "ContextMenu_UB_PumpFuel": "Adaugă de la Pompa de Combustibil",
+    "ContextMenu_UB_AddFromFixture": "Adaugă din Obiect",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "Alimentează din Butoi",
+    "ContextMenu_UB_BarrelUncutAction": "Tăierea Capacului Butoiului",
+    "ContextMenu_UB_UnscrewAction": "Deșurubarea Dopului Butoiului",
+    "ContextMenu_UB_PourIntoFixture": "Toarnă în Obiect",
+    "ContextMenu_UB_NoFixturesAvailable": "Niciun obiect din care să adaugi",
+    "ContextMenu_UB_UsefulBarrel": "Butoi"
+}

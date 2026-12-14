@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "%1が必要です。 <LINE> インベントリに入れるか、近くに置いてください。",
+    "Tooltip_UB_FunnelMissing": "%1が必要です。 <LINE> インベントリに入れるか、近くに置いてください。",
+    "Tooltip_UB_CantAddFluid": "この液体は入れられません",
+    "Tooltip_UB_BarrelEmpty": "ドラム缶は空です",
+    "Tooltip_UB_BarrelFull": "ドラム缶は満杯です",
+    "Tooltip_UB_DropHeavyItem": "先に重い物を降ろしてください。",
+    "Tooltip_UB_InVehicle": "車内ではできません。",
+    "Tooltip_UB_ObjectUnreachable": "対象に届きません。",
+    "Tooltip_UB_ObjectTooFar": "対象が遠すぎます。",
+    "Tooltip_UB_TakeRequiresHose": "ゴムホースが必要",
+    "Tooltip_UB_FillRequiresFunnel": "ろうとが必要",
+    "Tooltip_UB_PlumbingSealed": "この配管につながるドラム缶は密閉されています。 <LINE> 先に栓を外すか、蓋を切断してください。",
+    "Tooltip_UB_PlumbingNotWater": "この配管につながるドラム缶には水以外の物が入っています。"
+}

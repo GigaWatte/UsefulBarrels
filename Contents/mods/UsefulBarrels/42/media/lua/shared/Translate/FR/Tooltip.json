@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "Requis : %1. <LINE> Gardez-le dans l'inventaire ou posez-le à proximité.",
+    "Tooltip_UB_FunnelMissing": "Requis : %1. <LINE> Gardez-le dans l'inventaire ou posez-le à proximité.",
+    "Tooltip_UB_CantAddFluid": "Impossible d'ajouter ce liquide",
+    "Tooltip_UB_BarrelEmpty": "Le baril est vide",
+    "Tooltip_UB_BarrelFull": "Le baril est plein",
+    "Tooltip_UB_DropHeavyItem": "Posez d'abord l'objet lourd.",
+    "Tooltip_UB_InVehicle": "Impossible de faire cela dans un véhicule.",
+    "Tooltip_UB_ObjectUnreachable": "L'objet est inaccessible.",
+    "Tooltip_UB_ObjectTooFar": "L'objet est trop loin.",
+    "Tooltip_UB_TakeRequiresHose": "Tuyau en caoutchouc requis",
+    "Tooltip_UB_FillRequiresFunnel": "Entonnoir requis",
+    "Tooltip_UB_PlumbingSealed": "Le baril qui alimente cette plomberie est scellé. <LINE> Dévissez d'abord son bouchon ou découpez son couvercle.",
+    "Tooltip_UB_PlumbingNotWater": "Le baril qui alimente cette plomberie contient autre chose que de l'eau."
+}

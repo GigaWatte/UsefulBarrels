@@ -1,0 +1,16 @@
+{
+    "ContextMenu_UB_UnscrewPlug": "栓を外す",
+    "ContextMenu_UB_UncutLid": "蓋を切断する",
+    "ContextMenu_UB_CloseLid": "蓋を閉める",
+    "ContextMenu_UB_OpenLid": "蓋を開ける",
+    "ContextMenu_UB_RefuelFromVehicle": "燃料タンクから入れる",
+    "ContextMenu_UB_PumpFuel": "給油機から入れる",
+    "ContextMenu_UB_AddFromFixture": "設備から入れる",
+    "ContextMenu_UB_Handler": "Useful Barrels",
+    "ContextMenu_UB_RefuelFromBarrel": "ドラム缶から給油する",
+    "ContextMenu_UB_BarrelUncutAction": "ドラム缶の蓋を切断しています",
+    "ContextMenu_UB_UnscrewAction": "ドラム缶の栓を外しています",
+    "ContextMenu_UB_PourIntoFixture": "設備に注ぐ",
+    "ContextMenu_UB_NoFixturesAvailable": "液体を取れる設備がありません",
+    "ContextMenu_UB_UsefulBarrel": "ドラム缶"
+}

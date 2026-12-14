@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "Este necesar: %1. <LINE> Ține-l în inventar sau pune-l în apropiere.",
+    "Tooltip_UB_FunnelMissing": "Este necesar: %1. <LINE> Ține-l în inventar sau pune-l în apropiere.",
+    "Tooltip_UB_CantAddFluid": "Nu poți adăuga acest lichid",
+    "Tooltip_UB_BarrelEmpty": "Butoiul este gol",
+    "Tooltip_UB_BarrelFull": "Butoiul este plin",
+    "Tooltip_UB_DropHeavyItem": "Lasă jos mai întâi obiectul greu.",
+    "Tooltip_UB_InVehicle": "Nu poți face asta într-un vehicul.",
+    "Tooltip_UB_ObjectUnreachable": "Obiectul nu poate fi atins.",
+    "Tooltip_UB_ObjectTooFar": "Obiectul este prea departe.",
+    "Tooltip_UB_TakeRequiresHose": "Necesită Furtun de Cauciuc",
+    "Tooltip_UB_FillRequiresFunnel": "Necesită Pâlnie",
+    "Tooltip_UB_PlumbingSealed": "Butoiul care alimentează această instalație este sigilat. <LINE> Deșurubează-i mai întâi dopul sau taie-i capacul.",
+    "Tooltip_UB_PlumbingNotWater": "Butoiul care alimentează această instalație conține altceva decât apă."
+}

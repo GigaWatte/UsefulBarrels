@@ -1,0 +1,15 @@
+{
+    "Tooltip_UB_HoseMissing": "Benötigt: %1. <LINE> Im Inventar tragen oder in der Nähe ablegen.",
+    "Tooltip_UB_FunnelMissing": "Benötigt: %1. <LINE> Im Inventar tragen oder in der Nähe ablegen.",
+    "Tooltip_UB_CantAddFluid": "Diese Flüssigkeit kann nicht hinzugefügt werden",
+    "Tooltip_UB_BarrelEmpty": "Fass ist leer",
+    "Tooltip_UB_BarrelFull": "Fass ist voll",
+    "Tooltip_UB_DropHeavyItem": "Lege zuerst den schweren Gegenstand ab.",
+    "Tooltip_UB_InVehicle": "Im Fahrzeug nicht möglich.",
+    "Tooltip_UB_ObjectUnreachable": "Objekt ist nicht erreichbar.",
+    "Tooltip_UB_ObjectTooFar": "Objekt ist zu weit entfernt.",
+    "Tooltip_UB_TakeRequiresHose": "Gummischlauch benötigt",
+    "Tooltip_UB_FillRequiresFunnel": "Trichter benötigt",
+    "Tooltip_UB_PlumbingSealed": "Das Fass, das diese Leitung speist, ist versiegelt. <LINE> Schraube zuerst seinen Stopfen ab oder schneide den Deckel auf.",
+    "Tooltip_UB_PlumbingNotWater": "Das Fass, das diese Leitung speist, enthält etwas anderes als Wasser."
+}
