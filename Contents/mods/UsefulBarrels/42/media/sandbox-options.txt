@@ -70,10 +70,10 @@ option UsefulBarrels.BlowTorchUsesPerCut
 {type = integer, min = 0, max = 20, default = 2, page = UsefulBarrels, translation = UsefulBarrelsBlowTorchUsesPerCut,}
 
 option UsefulBarrels.BarrelCapacity
-{type = integer, min = 100, max = 1000, default = 0, page = UsefulBarrels, translation = UsefulBarrelsBarrelCapacity,}
+{type = integer, min = 0, max = 1000, default = 0, page = UsefulBarrels, translation = UsefulBarrelsBarrelCapacity,}
 
 option UsefulBarrels.BarrelHealth
-{type = integer, min = 100, max = 500, default = 0, page = UsefulBarrels, translation = UsefulBarrelsBarrelHealth,}
+{type = integer, min = 0, max = 500, default = 0, page = UsefulBarrels, translation = UsefulBarrelsBarrelHealth,}
 
 option UsefulBarrels.OpenBarrelRainFactor
 {type = double, min = 0, max = 2, default = 0, page = UsefulBarrels, translation = UsefulBarrelsOpenBarrelRainFactor,}
